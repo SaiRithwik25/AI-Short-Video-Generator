@@ -1,0 +1,45 @@
+{
+  "name": "video-generartor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^3.11.2",
+    "@google/generative-ai": "^0.24.0",
+    "@paypal/react-paypal-js": "^8.8.3",
+    "@radix-ui/react-dialog": "^1.1.6",
+    "@radix-ui/react-scroll-area": "^1.2.3",
+    "@radix-ui/react-separator": "^1.1.2",
+    "@radix-ui/react-slot": "^1.1.2",
+    "@radix-ui/react-tabs": "^1.1.3",
+    "@radix-ui/react-tooltip": "^1.1.8",
+    "@remotion/cli": "4.0.282",
+    "@remotion/cloudrun": "^4.0.282",
+    "axios": "^1.8.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "convex": "^1.19.5",
+    "firebase": "^11.4.0",
+    "inngest": "^3.32.8",
+    "lucide-react": "^0.477.0",
+    "moment": "^2.30.1",
+    "next": "15.2.1",
+    "next-themes": "^0.4.6",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-hot-toast": "^2.5.2",
+    "remotion": "4.0.282",
+    "sonner": "^2.0.2",
+    "tailwind-merge": "^3.0.2",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "tailwindcss": "^4"
+  }
+}
